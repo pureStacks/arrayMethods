@@ -765,7 +765,7 @@ The fourth approach also confirms that `'orange'` exists.
 
 ---
 
-# PART FIVE: Understanding the Final Output
+## PART FIVE: Understanding the Final Output
 
 ## 13. Understanding the `console.log()` Statements
 

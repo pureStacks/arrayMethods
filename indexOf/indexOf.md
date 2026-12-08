@@ -134,7 +134,7 @@ Its purpose is to search an array for a specified value and return the index of 
 
 In simple terms, it helps us answer this question:
 
-**"At what position can I find this particular value in the array?"**
+**"At what position can I find this particular value in the array?".**
 
 ### C. Passing `3.5` as an argument
 
